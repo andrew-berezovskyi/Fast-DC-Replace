@@ -1,6 +1,6 @@
 # FastDcReplace
 
-FastDcReplace is a Windows Forms tool that applies the inverse DC rules to outputs from [FastCdReplace](https://github.com/andrew-berezovskyi/FastCdReplace). It accepts CD text and binary results and can write reconstructed integer blocks as text.
+FastDcReplace is a Windows Forms tool that applies the inverse DC rules to outputs from [FastCdReplace](https://github.com/andrew-berezovskyi/Fast-CD-Replace). It accepts CD text and binary results and can write reconstructed integer blocks as text.
 
 ## Run on Windows
 
