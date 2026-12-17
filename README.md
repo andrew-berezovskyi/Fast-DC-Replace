@@ -1,5 +1,7 @@
 # FastDcReplace
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 FastDcReplace is a Windows Forms tool that applies the inverse DC rules to outputs from [FastCdReplace](https://github.com/andrew-berezovskyi/Fast-CD-Replace). It accepts CD text and binary results and can write reconstructed integer blocks as text.
 
 ## Run on Windows
@@ -30,3 +32,7 @@ Text input and output use blocks with a count followed by positive integers. Bin
 | [DcTextTransformer.cs](FastDcReplace/Core/DcTextTransformer.cs) | Inverse DC transformation rules |
 
 This is an educational utility for a project-specific format. There is no automated test project in this repository. For a manual smoke check, decode both outputs from the same FastCdReplace sample and compare the reconstructed integer sequences against the original input.
+
+## License
+
+The original application code and accompanying documentation are available under the [MIT License](LICENSE).
